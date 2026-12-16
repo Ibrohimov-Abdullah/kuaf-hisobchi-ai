@@ -47,7 +47,7 @@ export default function TelegramEntry() {
   return (
     <div className="flex min-h-screen flex-col items-center justify-center gap-4 p-8 text-center">
       <Script src="https://telegram.org/js/telegram-web-app.js" strategy="afterInteractive" onLoad={start} />
-      <img src="/icon.svg" alt="" className="h-14 w-14" />
+      <img src="/brand/logo-192.png" alt="" className="h-14 w-14" />
       {state === "loading" && <div className="h-7 w-7 animate-spin rounded-full border-[3px] border-brand-100 border-t-brand-700" />}
       {state === "not_linked" && (
         <p className="max-w-xs text-[15px]">🔒 Telegram hisobingiz ulanmagan. Saytga kiring → <b>Xavfsizlik</b> → <b>Telegramni ulash</b>.</p>

@@ -58,7 +58,7 @@ function Shell({ children }: { children: React.ReactNode }) {
       {/* Sidebar (desktop) */}
       <aside className="sticky top-0 hidden h-screen w-64 shrink-0 flex-col border-r border-line bg-white lg:flex">
         <div className="flex items-center gap-2.5 px-5 py-5">
-          <img src="/icon.svg" alt="" className="h-9 w-9" />
+          <img src="/brand/logo-192.png" alt="" className="h-9 w-9" />
           <div>
             <div className="text-[15px] font-bold leading-tight tracking-tight">Kuaf Hisobchi <span className="text-brand-700">AI</span></div>
             <div className="text-[11px] text-muted">Moliyaviy oqimlar nazorati</div>
@@ -100,7 +100,7 @@ function Shell({ children }: { children: React.ReactNode }) {
       <div className="flex min-w-0 flex-1 flex-col">
         <header className="sticky top-0 z-30 flex items-center gap-2 border-b border-line bg-white/85 px-4 py-3 backdrop-blur sm:px-6">
           <div className="flex shrink-0 items-center gap-2 lg:hidden">
-            <img src="/icon.svg" alt="" className="h-8 w-8" />
+            <img src="/brand/logo-192.png" alt="" className="h-8 w-8" />
             <span className="hidden text-[15px] font-bold sm:inline">Kuaf <span className="text-brand-700">AI</span></span>
           </div>
           <div className="hidden text-[13px] text-muted lg:block">{t("tagline")}</div>

@@ -52,7 +52,7 @@ export default function LoginPage() {
           ))}
         </svg>
         <div className="relative flex items-center gap-3">
-          <img src="/icon.svg" alt="" className="h-11 w-11" />
+          <img src="/brand/logo-192.png" alt="" className="h-11 w-11" />
           <div className="text-xl font-bold">Kuaf Hisobchi AI</div>
         </div>
         <div className="relative mt-auto max-w-md">
@@ -82,7 +82,7 @@ export default function LoginPage() {
       <div className="flex items-center justify-center p-6">
         <form onSubmit={submit} className="fade-up w-full max-w-sm">
           <div className="mb-8 flex items-center gap-3 lg:hidden">
-            <img src="/icon.svg" alt="" className="h-10 w-10" />
+            <img src="/brand/logo-192.png" alt="" className="h-10 w-10" />
             <div className="text-lg font-bold">Kuaf Hisobchi AI</div>
           </div>
           <h2 className="text-2xl font-semibold tracking-tight">{step === "pw" ? "Tizimga kirish" : "Ikki bosqichli tasdiq"}</h2>

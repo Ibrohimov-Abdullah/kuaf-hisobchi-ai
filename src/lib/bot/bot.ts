@@ -347,6 +347,12 @@ export async function setupWebhook() {
     { command: "help", description: "Yordam" },
     { command: "til", description: "Til / Тил / Язык" },
   ]);
+  await bot.api
+    .setMyDescription(
+      "Kuaf Hisobchi AI — tashkilotingiz pulini boshqaruvchi aqlli hisobchi.\n\n📊 Budjetlar qoldig'ini ko'ring\n🧾 Chek rasmini yuboring — AI xarajat so'rovini o'zi to'ldiradi\n✅ So'rovlarni bir tugma bilan tasdiqlang\n🤖 Istalgan savolni bering: «25 mln qaysi pul hisobidan to'landi?»\n\n🔒 Faqat tashkilot xodimlari uchun. Ulash: sayt → Xavfsizlik → Telegramni ulash.",
+    )
+    .catch(() => {});
+  await bot.api.setMyShortDescription("Pul qayerdan kelib, qayerga ketayotganini ko'ring. AI hisobchi, budjetlar, tasdiqlash.").catch(() => {});
   if (httpsApp()) {
     await bot.api.setChatMenuButton({ menu_button: { type: "web_app", text: "Ilova", web_app: { url: `${appUrl()}/tg` } } });
   }
