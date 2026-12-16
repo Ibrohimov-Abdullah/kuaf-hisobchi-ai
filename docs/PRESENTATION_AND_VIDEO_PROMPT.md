@@ -61,7 +61,7 @@ SLIDES:
 
 10. "BUZIB KO'RING" JONLI DEMO (tamper demo) — Left: database row edited directly with SQL (amount −10 mln). Right: app shows red "DIQQAT! Yozuv o'zgartirilgan — #NN qator". Caption: "Hatto ma'lumotlar bazasi administratori ham izsiz o'zgartira olmaydi."
 
-11. SERVER VA ARXITEKTURA — Diagram: Browser / Telegram → HTTPS → Next.js server (Railway) → PostgreSQL (encrypted fields) ; Server → Claude API (only masked data). Text: "Docker'da qadoqlangan: bitta buyruq bilan O'zbekistondagi data-markazga (UZCLOUD, Uztelecom) ko'chiriladi — shaxsga doir ma'lumotlar qonuniga muvofiq ma'lumotlar mamlakat ichida qoladi." Stack chips: Next.js, TypeScript, PostgreSQL, Claude AI, grammY (Telegram), Docker.
+11. SERVER VA ARXITEKTURA — Diagram: Browser / Telegram → HTTPS → Next.js server (Railway) → PostgreSQL (encrypted fields) ; Server → Claude API (only masked data). Text: "Docker'da qadoqlangan: bitta buyruq bilan tashkilotning o'z serveriga yoki O'zbekistondagi data-markazga ko'chiriladi — ma'lumot qayerda saqlanishini mijoz tanlaydi (2026 yil martdagi qonun o'zgarishiga mos)." Stack chips: Next.js, TypeScript, PostgreSQL, Claude AI, grammY (Telegram), Docker.
 
 12. NATIJA VA KELAJAK — Results: 3 til (UZ/RU/EN), web + Telegram + Mini App, 6 ta AI funksiya, 8 qatlam himoya. Roadmap: bank API integratsiyasi (avtomatik ko'chirma), 1C eksport, ko'p filialli tashkilotlar, prognoz modeli. Final line big: "Har bir so'm — nazoratda." + QR code placeholder to the live demo link + bot @kuaf_hisobchi_bot.
 

@@ -41,7 +41,7 @@ Director (all + approve + rules), accountant (all, can't approve), department he
 - Errors never leak stack traces to the client.
 
 ## Hosting and data residency
-The demo runs on Railway (cloud). The product ships as one Docker image + PostgreSQL, so an organisation can run it in a data centre in Uzbekistan (e.g. UZCLOUD, Uztelecom) to keep personal data in the country as the personal-data law requires. Only masked text is sent to the AI provider.
+The demo runs on Railway (cloud). The product ships as one Docker image + PostgreSQL, so an organisation can run it in a data centre in Uzbekistan (e.g. UZCLOUD, Uztelecom) when it wants its data to stay in the country. Note: Law No. 1125 (26 March 2026) narrowed mandatory in-country storage to biometric and genetic data and telecom subscriber data; other personal data may be stored in countries recognised as adequate, so where the data lives is the customer's choice. Only masked text is sent to the AI provider.
 
 ## Operational notes
 - Rotate `ENCRYPTION_KEY` / `LEDGER_HMAC_KEY` / `SESSION_SECRET` per deployment; keep them in the platform's secret store.
