@@ -6,6 +6,8 @@ Web app + Telegram bot + Telegram Mini App for managing an organisation's money 
 
 Hackathon track: *Tashkilot moliyaviy oqimlarini boshqarish va nazorat qilish.*
 
+**Live demo:** https://web-production-f409bb72.up.railway.app · **Telegram:** [@kuaf_hisobchi_bot](https://t.me/kuaf_hisobchi_bot)
+
 ## What it does
 
 | | |
