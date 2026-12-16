@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-canvas: #f4f6f8;
+  --color-ink: #0f172a;
+  --color-muted: #64748b;
+  --color-line: #e2e8f0;
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-brand-500: #14b8a6;
+  --color-brand-600: #0d9488;
+  --color-brand-700: #0f766e;
+  --color-brand-800: #115e59;
+  --color-brand-900: #134e4a;
+}
+
+html { -webkit-tap-highlight-color: transparent; }
+body { font-feature-settings: "tnum" 1, "cv11" 1; }
+.num { font-variant-numeric: tabular-nums; }
+
+@layer components {
+.card { @apply rounded-2xl border border-line bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)]; }
+.input { @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-[15px] outline-none transition focus:border-brand-600 focus:ring-4 focus:ring-brand-100; }
+.label { @apply mb-1.5 block text-[13px] font-medium text-muted; }
+
+.md h1, .md h2, .md h3 { @apply mt-4 mb-1.5 font-semibold text-ink; }
+.md h2 { @apply text-base; }
+.md p { @apply my-1.5; }
+.md ul { @apply my-1.5 list-disc pl-5; }
+.md ol { @apply my-1.5 list-decimal pl-5; }
+.md li { @apply my-0.5; }
+.md strong { @apply font-semibold text-ink; }
+}
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+.fade-up { animation: fadeUp .35s ease both; }
+
+@media print {
+  aside, nav, header, .no-print { display: none !important; }
+  main { padding: 0 !important; }
+  .card { box-shadow: none; border-color: #ddd; }
+}
