@@ -8,8 +8,10 @@ declare global {
 }
 
 function create() {
-  const url = process.env.DATABASE_URL;
-  if (!url) throw new Error("DATABASE_URL is not set");
+  // postgres.js connects lazily (on the first query), so a missing URL only matters at runtime.
+  // During `next build` (Docker) there is no database: use a placeholder that is never contacted.
+  const url = process.env.DATABASE_URL ?? "postgres://build@localhost:5432/unset";
+  if (!process.env.DATABASE_URL && process.env.NEXT_PHASE !== "phase-production-build") console.warn("[kuaf] DATABASE_URL is not set");
   const isLocal = /localhost|127\.0\.0\.1|\.railway\.internal/.test(url);
   return postgres(url, {
     max: 10,
